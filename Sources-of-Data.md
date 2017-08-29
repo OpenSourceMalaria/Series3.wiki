@@ -1,0 +1,11 @@
+# **Resources**
+
+## **Molecules and How to Visualize Them**
+
+[Google Sheet of all OSM Compounds](https://docs.google.com/spreadsheets/d/1Rvy6OiM291d1GN_cyT6eSw_C3lSuJ1jaR7AJa8hgGsc/edit#gid=510297618) (Can filter Series 3).<br>
+[Sister sheet that explains column headings (i.e. assays used)](https://docs.google.com/spreadsheets/d/1CyF9O1zu46I-l2eRgRtMK8oBZRJV2um0482j17aVIC4/edit#gid=0).<br>
+
+## **Lab Notebooks**
+[Mathamsanqa (Tha) Bhebhe's Lab Notebook](https://au-mynotebook.labarchives.com/share/Tha%2520OSM%2520Series%25203/MjAuOHwyNzA2OS8xNi9UcmVlTm9kZS8zNTExOTk0NjU0fDUyLjg=)<br>
+[Ryan Macdonald's Lab Notebook](https://au-mynotebook.labarchives.com/share/Ryan%2520Macdonald/MC4wfDI5OTgxLzAvVHJlZU5vZGUvNDQ5NTg1MDA3fDAuMA==)<br>
+[Index of existing Series 3 compounds](https://docs.google.com/document/d/1TNHPUa4OaEHVj8xVbqlOUUCSEbydEDcGwanmBX0VKvM/edit?usp=sharing)
