@@ -1,0 +1,1 @@
+OSM-S-106 has been sent to UCSD for MoA studies (see issue [#524](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524))
