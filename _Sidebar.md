@@ -8,6 +8,9 @@
 
 [[All Analogs Evaluated to Date]]
 
+## Mechanism of Action, Activity and Toxicity
+[[Mechanism of Action]]
+
 ## Synthetic Chemistry
 [[Synthesis of the Original Hit]]
 
