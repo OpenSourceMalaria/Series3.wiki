@@ -34,7 +34,7 @@ Calculated Compound Parent Properties:
 
 [Liver stage malaria activity](https://docs.google.com/spreadsheets/d/1qzgP--n5TH4zPC0yZPsF-OZSM48hFJZdXs7IZ3Ecf0A/edit?usp=sharing)
 
-| Species tested | Assay plate conc (uM) | Assay tested        | Parasite IC50 (uM) | STD Parasite IC50 or 95% Confidence Intervals | Max % parasite inhibition | Max % HepG2 inhibition |
+| Species tested | Assay plate conc (uM) | Assay tested        | Parasite IC50 (uM) | STD Parasite IC50 or 95% Confidence Intervals | Max % parasite inhibition | HepG2 IC50 (uM) |
 |----------------|-----------------------|---------------------|--------------------|-----------------------------------------------|---------------------------|------------------------|
 | P.berghei      |10                     | Luciferase Envision | 2.348|0.7453 to 7.396|98.87%|>10|
 
