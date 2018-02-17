@@ -1,4 +1,4 @@
-The original hit for OSM Series 3 is the following compound.
+The original hit for OSM Series 3 is the following compound, 3-(4-aminothieno[3,2-d]pyrimidin-6-yl)benzenesulfonamide.
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Molecule%20Structures/OSM-S-106.png" align="centre" height="160" ></a>
 
@@ -7,7 +7,7 @@ SMILES: NC1=C2C(C=C(C3=CC=CC(S(=O)(N)=O)=C3)S2)=NC=N1
 InChl: InChI=1S/C12H10N4O2S2/c13-12-11-9(15-6-16-12)5-10(19-11)7-2-1-3-8(4-7)20(14,17)18/h1-6H,(H2,13,15,16)(H2,14,17,18)
 InChl key: MQMXDJVOZKMSNT-UHFFFAOYSA-N
 
-Codes/data for this compound elsewhere: [CHEMBL581088](https://www.ebi.ac.uk/chembldb/index.php/compound/inspect/CHEMBL581088), [TCMDC-135294](https://pubchem.ncbi.nlm.nih.gov/compound/44528665#section=Top), MMV025100, OSM-S-106
+Codes/data for this compound elsewhere: [CHEMBL581088](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL581088), [Pubchem CID 44528665](https://pubchem.ncbi.nlm.nih.gov/compound/44528665#section=Top), TCMDC-135294, MMV025100, [OSM-S-106](https://malaria.ourexperiment.org/osm_procedures/7189/Preparation_of_OSMS106.html)
 
 Calculated Compound Parent Properties:
 
