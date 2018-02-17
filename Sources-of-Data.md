@@ -10,3 +10,6 @@
 [Ryan Macdonald's Lab Notebook](https://au-mynotebook.labarchives.com/share/Ryan%2520Macdonald/MC4wfDI5OTgxLzAvVHJlZU5vZGUvNDQ5NTg1MDA3fDAuMA==)<br>
 [Index of existing Series 3 compounds](https://docs.google.com/document/d/1TNHPUa4OaEHVj8xVbqlOUUCSEbydEDcGwanmBX0VKvM/edit?usp=sharing)                           
 [Table of all OSM S3 compounds](https://docs.google.com/document/d/1r-jJ0t4YuP3zsFnIPSM2K_cZjsak3JJhqNrfwMGr5Sw/edit)
+
+## **Reports/Theses**
+[James Cronshaw's Honours Thesis](http://figshare.com/articles/ThesisforUpload.pdf/102049) (has been examined).
