@@ -8,9 +8,9 @@
 ## **Lab Notebooks**
 [Mathamsanqa (Tha) Bhebhe's Lab Notebook](https://au-mynotebook.labarchives.com/share/Tha%2520OSM%2520Series%25203/MjAuOHwyNzA2OS8xNi9UcmVlTm9kZS8zNTExOTk0NjU0fDUyLjg=)<br>
 [Ryan Macdonald's Lab Notebook](https://au-mynotebook.labarchives.com/share/Ryan%2520Macdonald/MC4wfDI5OTgxLzAvVHJlZU5vZGUvNDQ5NTg1MDA3fDAuMA==)<br>
-[Index of existing Series 3 compounds](https://docs.google.com/document/d/1TNHPUa4OaEHVj8xVbqlOUUCSEbydEDcGwanmBX0VKvM/edit?usp=sharing)                           
-[Table of all OSM S3 compounds](https://docs.google.com/document/d/1r-jJ0t4YuP3zsFnIPSM2K_cZjsak3JJhqNrfwMGr5Sw/edit)
-Original Labtrove Lab Books for Series 3 [Synthetic Chemistry](http://malaria.ourexperiment.org/aminotpseries) and [General Biological Results for OSM, containing many Series 3 results](http://malaria.ourexperiment.org/biological_data).
+[Index of existing Series 3 compounds](https://docs.google.com/document/d/1TNHPUa4OaEHVj8xVbqlOUUCSEbydEDcGwanmBX0VKvM/edit?usp=sharing)<br>
+[Table of all OSM S3 compounds](https://docs.google.com/document/d/1r-jJ0t4YuP3zsFnIPSM2K_cZjsak3JJhqNrfwMGr5Sw/edit)<br>
+Original Labtrove Lab Books for Series 3 [Synthetic Chemistry](http://malaria.ourexperiment.org/aminotpseries) and [General Biological Results for OSM, containing many Series 3 results](http://malaria.ourexperiment.org/biological_data).<br>
 At the very start of the project, the work was discussed on The Synaptic Leap, for example [here](http://www.thesynapticleap.org/node/343).
 
 ## **Reports/Theses**
