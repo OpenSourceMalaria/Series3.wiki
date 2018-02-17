@@ -1,6 +1,6 @@
 The original hit for OSM Series 3 is the following compound.
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/OSM-S-106%20synth%20scheme%20v2.png" align="centre" height="190" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Molecule%20Structures/OSM-S-106.png" align="centre" height="190" ></a>
 
 Strings:
 SMILES: NC1=C2C(C=C(C3=CC=CC(S(=O)(N)=O)=C3)S2)=NC=N1
