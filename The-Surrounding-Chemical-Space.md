@@ -1,0 +1,25 @@
+This section is for any other molecules out there that are similar to Series 3.
+
+**TCAMS Data Set**
+
+[TCMDC-134392](https://pubchem.ncbi.nlm.nih.gov/substance/85863501#section=Top)
+
+[TCMDC-135255](https://pubchem.ncbi.nlm.nih.gov/compound/44528605#section=Biological-Test-Results)
+
+[TCMDC-132385](https://pubchem.ncbi.nlm.nih.gov/compound/44523935#section=Biological-Test-Results)
+
+**Commercially available**
+
+An analysis of which commercially-available compounds are available has been done, and several compounds purchased and evaluated. [OSM-S-72 to OSM-S-80](https://github.com/OpenSourceMalaria/Series3/wiki/All-Analogs-Evaluated-to-Date), they were all not potent. 
+
+**Other Sources (e.g. Academic Labs)**
+
+Azaindoles - doi:10.1016/j.bmcl.2009.03.034
+
+Functionalised sulphonamides - doi: 10.1002/qsar.200420038
+
+2,4-Diaminothienopyrimidines - dx.doi.org/10.1021/jm401760c
+
+Purines and 7‑Deazapurines - doi: 10.1021/acs.jmedchem.5b00931
+
+Thienopyridines - 10.1021/jm0510979
