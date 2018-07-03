@@ -23,3 +23,5 @@ Functionalised sulphonamides - doi: 10.1002/qsar.200420038
 Purines and 7‑Deazapurines - doi: 10.1021/acs.jmedchem.5b00931
 
 Thienopyridines - 10.1021/jm0510979
+
+Thienopyridines - dx.doi.org/10.1016/j.ejmech.2015.11.012
