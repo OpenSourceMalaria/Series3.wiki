@@ -1,5 +1,5 @@
-The mechanism of action is currently unknown but inhibition of various malarial kinases is the suspected MOA 
+The mechanism of action of OSM-S-106 is unknown. A strong possibility is the inhibition of a kinase. [Predictive modeling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503) suggested several targets. [Subsequent production of two relevant proteins](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) (Pf CLK1 and PKA-R) has taken place ready for evaluation in binding studies.<br>
 
-[Predictive modeling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503) and [subsequent production of two relevant proteins](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) (Pf CLK1 and PKA-R) ready for evaluation in binding studies<br>
-[SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg)<br>
-[OSM-S-106 has been sent to UCSD for MoA studies, issue #524](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524)
+In parallel, [OSM-S-106 has been sent to UCSD](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) for MoA studies via the generation of resistant mutants.
+
+A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out.
