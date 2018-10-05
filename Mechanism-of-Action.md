@@ -5,3 +5,4 @@ In parallel, [OSM-S-106 has been sent to UCSD](https://github.com/OpenSourceMala
 A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out.
 
 The commercially available pan-clk inhbitor TG003 bears some structural resemblance to the series 3 hit.
+![tg003](https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/114581.jpg)
