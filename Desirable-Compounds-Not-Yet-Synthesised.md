@@ -4,4 +4,4 @@ Links needed in this section to failed attempts,or suggestions that are promisin
 
 
 Additionally a small library of compounds was proposed by Mandrake (Anthony) in 2017 based on the idea of mimicking ATP - compounds in green boxes should have somewhat decent cellular permeability: 
-a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/mandrake_2017_proposal.png" ></a>
+<img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/mandrake_2017_proposal.png" >
