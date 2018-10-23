@@ -4,7 +4,7 @@ Links needed in this section to failed attempts,or suggestions that are promisin
 <img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/The%20Furan.png" align="centre" height="100" ></a>
 
 
-Currently trying to synthesize **The Furan**, it is the furan analogue of OSM-S-106. [Discussion on the synthesis of the furan](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/539)
+All laboratory efforts are currently going towards producing the furanyl analogue of OSM-S-106 (image above) -  [Discussion of synthetic chemistry](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/539)
 
 SMILES: NC1=C2C(C=C(C3=CC=CC(S(=O)(N)=O)=C3)O2)=NC=N1
 
