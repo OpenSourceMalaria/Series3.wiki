@@ -7,7 +7,7 @@
 
  All laboratory efforts are currently going towards producing the furanyl analogue of OSM-S-106 (image above) -  [Discussion of synthetic chemistry](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/539)
 
-A carboxylic acid analogue of the hit has been proposed by many team members and a possible synthetic pathway is described below: 
+A carboxylic acid analogue of the hit has been proposed by many team members and a probable synthetic pathway for it is described below: 
 <img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/S3%20Acid%20Test.png" height="200" ></a>
 
 # Other possible molecules of interest:
