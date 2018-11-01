@@ -2,7 +2,6 @@ The original hit for OSM Series 3 is the following compound, 3-(4-aminothieno[3,
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Molecule%20Structures/OSM-S-106.png" align="centre" height="160" ></a>
 
-Strings:
 SMILES: NC1=C2C(C=C(C3=CC=CC(S(=O)(N)=O)=C3)S2)=NC=N1
 
 InChl: InChI=1S/C12H10N4O2S2/c13-12-11-9(15-6-16-12)5-10(19-11)7-2-1-3-8(4-7)20(14,17)18/h1-6H,(H2,13,15,16)(H2,14,17,18)
