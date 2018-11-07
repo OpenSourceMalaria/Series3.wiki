@@ -10,6 +10,6 @@ The commercially available ATP competitive pan-clk inhibitor TG003 bears some st
 
 ![tg003](https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/114581.jpg)
 
-OSM-S-106 also looks rather similar to the natural product phosphodiesterase inhibitor carboxamycin: 
+OSM-S-106 also looks rather similar to the natural product phosphodiesterase inhibitor caboxamycin: 
 
 ![cmycin](https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/cmycin.jpg)
