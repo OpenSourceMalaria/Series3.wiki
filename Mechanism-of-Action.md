@@ -11,10 +11,10 @@ A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/316
 
 Carbonic anhydrase might be a possible off-target of concern as the S3 hit has exposed arylsulfonamide functionality. 
 
+<h1> Similar looking molecules <h1/>
 The commercially available ATP competitive pan-clk inhibitor TG003 bears some structural resemblance to OSM-S-106:
 
 ![tg003](https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/114581.jpg)
 
 OSM-S-106 also looks rather similar to the natural product cAMP competitive phosphodiesterase inhibitor caboxamycin: 
-
 ![cmycin](https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/cmycin.png)
