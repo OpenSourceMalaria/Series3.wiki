@@ -19,6 +19,6 @@ Some solubility issues were flagged in previous rounds of testing for the aminot
 
 All the other molecules were intermediates to the final products and they too were not potent.
 
-**Results from the November/December 2018 S3 screen: **
+Results from the November/December 2018 S3 screen:
 
 <img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Series%203%20Nov%202018.jpg" align="centre" >
