@@ -1,7 +1,7 @@
 [Index of all Series 3 compounds](https://docs.google.com/document/d/1r-jJ0t4YuP3zsFnIPSM2K_cZjsak3JJhqNrfwMGr5Sw/edit) and [Master List of all OSM compounds](https://docs.google.com/spreadsheets/d/1Rvy6OiM291d1GN_cyT6eSw_C3lSuJ1jaR7AJa8hgGsc/edit#gid=510297618) (can filter on Series 3) <-- There is a chance that not all Series 3 compounds are in the Master List.
 
 ## Compounds Synthesised and Biologically Evaluated
-(as of Feb 2018 - raw files are available in this repo for editing)
+(as of early 2019 - raw files are available in this repo for editing)
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Sheets%20of%20Compounds%20Made/S3%20Synthesised%20and%20tested%20v3.png" align="centre" height="1000" ></a>
 
@@ -19,6 +19,6 @@ Some solubility issues were flagged in previous rounds of testing for the aminot
 
 All the other molecules were intermediates to the final products and they too were not potent.
 
-Results from the November/December 2018 S3 screen:
+Results from the November/December 2018 S3 screen (all novel compounds in this screen were inactive):
 
 <img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Series%203%20Nov%202018.jpg" align="centre" >
