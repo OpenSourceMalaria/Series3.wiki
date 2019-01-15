@@ -7,7 +7,7 @@ The above molecules have been sent to [Kansas State University](https://github.c
 
 [There is also recent and strong experimental evidence that OSM-S-106 also inhibits transfer RNA synthesis within the malarial cell](https://github.com/OpenSourceMalaria/Series3/issues/12) - whether this is the sole mechanism of OSM-S-106 remains under investigation 
 
-A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out.
+A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out and showed kinase enzymes as the likely drug target. 
 
 [Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. had been inconclusive, with a "general death" profile observed.
 
