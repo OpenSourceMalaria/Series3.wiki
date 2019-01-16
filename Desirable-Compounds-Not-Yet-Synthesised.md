@@ -1,4 +1,4 @@
-# Furanyl analogue (most important as of jan 2019):
+# Furanyl analogue:
 
 <img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/The%20Furan.png" align="centre" height="100" ></a>
 
