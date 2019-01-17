@@ -11,7 +11,7 @@ A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/316
 
 [Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. had been inconclusive, with a "general death" profile observed.
 
-Carbonic anhydrase might be a possible off-target of concern as the S3 hit has exposed arylsulfonamide functionality. 
+Human carbonic anhydrase might be a possible off-target of concern as the S3 hit has exposed arylsulfonamide functionality. 
 
 <h1> Similar looking molecules <h1/>
 
@@ -19,5 +19,7 @@ The commercially available ATP competitive pan-clk inhibitor TG003 bears some st
 
 ![tg003](https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/114581.jpg)
 
-OSM-S-106 also looks rather similar to the natural product cAMP competitive phosphodiesterase inhibitor ca(r)boxamycin: 
+OSM-S-106 also looks rather similar to the natural product cAMP competitive phosphodiesterase inhibitor ca(r)boxamycin:
+
+ 
 ![cmycin](https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/cmycin.png)
