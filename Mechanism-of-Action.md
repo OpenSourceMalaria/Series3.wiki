@@ -9,7 +9,7 @@ The above molecules have been sent to [Kansas State University](https://github.c
 
 A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out and showed kinase enzymes as the likely drug target. 
 
-[Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. had been inconclusive, with a "general death" profile observed.
+[Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. have been inconclusive, with a "general death" profile observed.
 
 Human carbonic anhydrase might be a possible off-target of concern as the S3 hit has exposed arylsulfonamide functionality. 
 
