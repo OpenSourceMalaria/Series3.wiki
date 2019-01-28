@@ -1,15 +1,20 @@
-The mechanism of action of OSM-S-106 is currently not fully elucidated but multiple targets are suspected. A strong possibility is the inhibition of one or more kinases. [Predictive modeling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503) suggested several targets. [Subsequent production of two relevant proteins](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) (Pf CLK1 and PKA-R) has proven successful.<br>
+The mechanism of action of OSM-S-106 is not known.
+
+A possibility is the inhibition of one or more kinases. [Predictive modeling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503) suggested several targets. [Subsequent production of two relevant proteins](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) (Pf CLK1 and PKA-R) was successful. The below molecules (high, medium, low potency vs Pfal) were sent to the relevant laboratory in [Kansas State University](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) for evaluation. At the same time the molecules were also sent to the University of North Carolina for screening against a broader range of kinases.
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/UNC%20and%20KSU%20Nov%202018.png" align="centre" height="160" ></a>
 
-The above molecules have been sent to [Kansas State University](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) and to the University of North Carolina for kinase screening.
+[There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits Pfal asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12); several experiments were then scheduled to validate this finding:
 
+a) Marcus Lee (Sanger) is doing CRISP/Cas9 validation and Jacquin Niles (MIT) is doing conditional knock-downs.
 
-[There is also recent and strong experimental evidence that OSM-S-106 also inhibits transfer RNA synthesis within the malarial cell](https://github.com/OpenSourceMalaria/Series3/issues/12) - whether this is the sole mechanism of OSM-S-106 remains under investigation 
+b) Stuart Ralph (Uni Melbourne) is happy to investigate by using radiolabelled amino acids +/- OSM-S-106 to see if protein synthesis is affected (as predicted), and to see if the IC50 alters in the presence of excess asparagine. The former experiment is something that Sabine Ottilie in Elizabeth's lab is also happy to do.
 
-A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out and showed kinase enzymes as the likely drug target. 
+c) Ho Leung has built a homology model of the target, and has started docking of ligand and target. He is happy to express the protein in his lab if helpful towards a biophysics or co-crystal structure validation. Protein expression has also been volunteered by the SGC (Al Edwards, offline suggestion to Mat Todd).
 
-[Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. have been inconclusive, with a "general death" profile observed.
+A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out and showed kinases as the likely target. 
+
+[Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. had been inconclusive, with a "general death" profile observed.
 
 Human carbonic anhydrase might be a possible off-target of concern as the S3 hit has exposed arylsulfonamide functionality. 
 
