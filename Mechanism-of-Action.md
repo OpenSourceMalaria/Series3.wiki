@@ -12,7 +12,7 @@ b) Stuart Ralph (Uni Melbourne) is happy to investigate by using radiolabelled a
 
 c) Ho Leung has built a homology model of the target, and has started docking of ligand and target. He is happy to express the protein in his lab if helpful towards a biophysics or co-crystal structure validation. Protein expression has also been volunteered by the SGC (Al Edwards, offline suggestion to Mat Todd).
 
-A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out and showed kinases as the likely target. [Chris Swain verified this with other prediction packages] (https://www.macinchem.org/reviews/bioactivities/bioactivities.php)
+A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out and showed kinases as the likely target. [Chris Swain verified this with other prediction packages](https://www.macinchem.org/reviews/bioactivities/bioactivities.php)
 
 [Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. had been inconclusive, with a "general death" profile observed.
 
