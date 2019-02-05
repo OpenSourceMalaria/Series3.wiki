@@ -4,7 +4,7 @@ A possibility is the inhibition of one or more kinases. [Predictive modeling](ht
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/UNC%20and%20KSU%20Nov%202018.png" align="centre" height="160" ></a>
 
-[There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits Pfal asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12); several experiments were then scheduled to validate this finding:
+[There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits Pfal asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12). This is a potentially interesting, unique target, e.g. [here](https://www.nature.com/articles/ncomms9775). Several experiments were then scheduled to validate this finding:
 
 a) Marcus Lee (Sanger) is doing CRISP/Cas9 validation and Jacquin Niles (MIT) is doing conditional knock-downs.
 
