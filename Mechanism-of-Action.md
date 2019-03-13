@@ -6,7 +6,7 @@ A possibility is the inhibition of one or more kinases. [Predictive modeling](ht
 
 [There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits Pfal asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12). This is a potentially interesting, unique target, e.g. [here](https://www.nature.com/articles/ncomms9775). Several experiments were then scheduled to validate this finding:
 
-a) Marcus Lee (Sanger) is doing CRISP/Cas9 validation and Jacquin Niles (MIT) is doing conditional knock-downs.
+a) Marcus Lee (Sanger) is doing Cas9 validation and Jacquin Niles (MIT) is doing conditional knock-downs.
 
 b) Stuart Ralph (Uni Melbourne) is happy to investigate by using radiolabelled amino acids +/- OSM-S-106 to see if protein synthesis is affected (as predicted), and to see if the IC50 alters in the presence of excess asparagine. The former experiment is something that Sabine Ottilie in Elizabeth's lab is also happy to do.
 
