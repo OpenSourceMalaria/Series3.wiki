@@ -20,3 +20,6 @@ Laboratory efforts are currently going towards producing the furanyl analogue of
 
 The below set of compounds were proposed by Mfernflower based on the similarity of the S3 hit to the natural product ca(r)boxamycin:
 <img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/caboxamycin_s3-hybrids.png" >
+
+A series of "truncated" analogues lacking the sulfonamide were proposed by an joint effort between MFernflower and Tha:
+<img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/truncated_systems.png" >
