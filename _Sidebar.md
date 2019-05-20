@@ -19,3 +19,6 @@
 [[Synthesis of the Original Hit]]
 
 [[Desirable Compounds Not Yet Synthesised]]
+
+## Misc
+[[Funding for this Series]]
