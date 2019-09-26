@@ -25,3 +25,5 @@ Purines and 7‑Deazapurines - doi: 10.1021/acs.jmedchem.5b00931
 Thienopyridines - 10.1021/jm0510979
 
 Thienopyridines - dx.doi.org/10.1016/j.ejmech.2015.11.012
+
+The compound used in several control experiments lacking the sulfonamide, OSM-S-123, which is inactive against the parasite, [has other biological activity of its own](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503#issuecomment-309237321).
