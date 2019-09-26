@@ -31,3 +31,5 @@ In the course of [predictive work performed by Vito Spadaveccio](https://github.
 ...including the "inverted" thienopyrimidine in which the sulfur atom faces south rather than north.
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/The%20Inverted.png" height="200" ></a>
+
+Several compounds were suggested as a result of [modeling studies with the potential kinase target PKA](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/549).
