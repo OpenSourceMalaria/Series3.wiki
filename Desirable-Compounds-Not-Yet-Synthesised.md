@@ -26,4 +26,4 @@ A series of "truncated" analogues lacking the sulfonamide were proposed by an jo
 
 In the course of [predictive work performed by Vito Spadaveccio](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503), a number of S3 analogues were predicted as binders for the putative target, CLK1.
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/Vito%20CLK1%20Binders.png" height="750" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/Vito%20CLK1%20Binders.png" height="300" ></a>
