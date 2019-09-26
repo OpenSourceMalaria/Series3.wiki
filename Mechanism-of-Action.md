@@ -1,8 +1,10 @@
-The mechanism of action of OSM-S-106 is not known.
+The mechanism of action (MoA) of OSM-S-106 is not known, and this is under active investigation. Though it has been challenging to find analogous compounds that are biologically active, the promise of the series is significantly increased if OSM-S-106 were to possess a novel MoA.
 
-A possibility is the inhibition of one or more kinases. [Predictive modeling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503) suggested several targets. [Subsequent production of two relevant proteins](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) (Pf CLK1 and PKA-R) was successful. The below molecules (high, medium, low potency vs Pfal) were sent to the relevant laboratory in [Kansas State University](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) for evaluation. At the same time the molecules were also sent to the University of North Carolina for screening against a broader range of kinases.
+A possible MoA, based on the similarity of OSM-S-106 to other known active compounds, is the inhibition of one or more kinases. [Early predictive modeling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503) suggested several targets. [Subsequent production of two relevant proteins](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) (Pf CLK1 and PKA-R) was successful. The below molecules (high, medium, low potency vs Pfal) were sent to the relevant laboratory in [Kansas State University](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) for evaluation against these proteins.
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/UNC%20and%20KSU%20Nov%202018.png" align="centre" height="160" ></a>
+
+The same molecules were sent to the University of North Carolina for screening against a broader range of kinases.
 
 [There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits Pfal asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12). This is a potentially interesting, unique target, e.g. [here](https://www.nature.com/articles/ncomms9775). Several experiments were then scheduled to validate this finding:
 
