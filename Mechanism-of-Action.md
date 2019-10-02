@@ -6,7 +6,7 @@ Clues may be gleaned from the [surrounding chemical space](https://github.com/Op
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/UNC%20and%20KSU%20Nov%202018.png" align="centre" height="160" ></a>
 
-The same molecules were sent to the University of North Carolina for screening against a broader range of kinases.
+[The same molecules were sent to the University of North Carolina for screening against a broader range of kinases](https://github.com/OpenSourceMalaria/Series3/issues/17).
 
 [There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits Pfal asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12). This is a potentially interesting, unique target, e.g. [here](https://www.nature.com/articles/ncomms9775). Several experiments were then scheduled to validate this finding:
 
