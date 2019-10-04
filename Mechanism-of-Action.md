@@ -16,6 +16,8 @@ b) Stuart Ralph (Uni Melbourne) is happy to investigate by using radiolabelled a
 
 c) Ho Leung has built a homology model of the target, and has started docking of ligand and target. He is happy to express the protein in his lab if helpful towards a biophysics or co-crystal structure validation. Protein expression has also been volunteered by the SGC (Al Edwards, offline suggestion to Mat Todd).
 
+d) Valentina Garcia in Joe DeRisi's lab at UCSF have conducted [cell-free translation inhibition experiments that appeared to show OSM-S-106 does not inhibit translation](https://github.com/OpenSourceMalaria/Series3/issues/15), but this is not inconsistent with inhibition of Arg-tRNA ligase.
+
 [Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. had been inconclusive, with a "general death" profile observed.
 
 Carbonic anhydrase [has also been raised as a potential target worthy of further investigation multiple times](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/561). 
