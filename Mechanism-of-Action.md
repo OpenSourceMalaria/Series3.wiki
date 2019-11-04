@@ -22,6 +22,12 @@ d) Valentina Garcia in Joe DeRisi's lab at UCSF have conducted [cell-free transl
 
 Carbonic anhydrase [has also been raised as a potential target worthy of further investigation multiple times](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/561). 
 
+Here (https://doi.org/10.1016/j.ijpddr.2017.01.003) 31 primary sulfonamide compounds sourced from the GlaxoSmithKline (GSK) Tres Cantos antimalarial set (TCAMS) were investigated for their ability to selectively inhibit the in vitro growth of Plasmodium falciparum asexual stage malaria parasites. As the PS moiety is known to inhibit carbonic anhydrase (CA) enzymes from many organisms, the PS compounds were assessed for recombinant P. falciparumCA (PfCA) mediated inhibition of CO2 hydration. The PfCA inhibition activity did not correlate with antiplasmodial potency.
+
+Benzenesulfonamides bearing various substituted (hetero)aryl rings in the para-position were evaluated as human carbonic anhydrase (hCA, EC 4.2.1.1) inhibitors against isoforms hCA I, II, IX, and XII. Most of the prepared sulfonamides showed low inhibition against hCA I isoform, whereas the other cytosolic isoenzyme, hCA II, was strongly affected. (DOI: 10.1021/acs.jmedchem.5b01771)
+
+
+
 <h1> Similar looking molecules <h1/>
 
 The commercially available ATP competitive pan-clk inhibitor TG003 bears some structural resemblance to OSM-S-106:
