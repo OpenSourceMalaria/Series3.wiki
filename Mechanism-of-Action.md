@@ -18,9 +18,9 @@ c) Ho Leung has built a homology model of the target, and has started docking of
 
 d) Valentina Garcia in Joe DeRisi's lab at UCSF have conducted [cell-free translation inhibition experiments that appeared to show OSM-S-106 does not inhibit translation](https://github.com/OpenSourceMalaria/Series3/issues/15), but this is not inconsistent with inhibition of Arg-tRNA ligase.
 
-[Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. had been inconclusive, with a "general death" profile observed.
+e) [Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. had been inconclusive, with a "general death" profile observed.
 
-Carbonic anhydrase [has also been raised as a potential target worthy of further investigation multiple times](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/561). 
+f) Carbonic anhydrase [has also been raised as a potential target worthy of further investigation multiple times](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/561). Claudiu T. Supuran and his team from Uni of Florence ran an inhibition assay of OSM-S-106 and OSM-S-123 against PfηCA. [Our lead compound looks like a promising inhibitor of PfηCA.](https://github.com/OpenSourceMalaria/Series3/issues/14) 
 
 Here (https://doi.org/10.1016/j.ijpddr.2017.01.003) 31 primary sulfonamide compounds sourced from the GlaxoSmithKline (GSK) Tres Cantos antimalarial set (TCAMS) were investigated for their ability to selectively inhibit the in vitro growth of Plasmodium falciparum asexual stage malaria parasites. As the PS moiety is known to inhibit carbonic anhydrase (CA) enzymes from many organisms, the PS compounds were assessed for recombinant P. falciparumCA (PfCA) mediated inhibition of CO2 hydration. The PfCA inhibition activity did not correlate with antiplasmodial potency.
 
