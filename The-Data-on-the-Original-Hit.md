@@ -8,7 +8,7 @@ InChl: InChI=1S/C12H10N4O2S2/c13-12-11-9(15-6-16-12)5-10(19-11)7-2-1-3-8(4-7)20(
 
 InChl key: MQMXDJVOZKMSNT-UHFFFAOYSA-N
 
-Codes/data for this compound elsewhere: [CHEMBL581088](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL581088), [Pubchem CID 44528665](https://pubchem.ncbi.nlm.nih.gov/compound/44528665#section=Top), TCMDC-135294, MMV025100, [OSM-S-106](https://malaria.ourexperiment.org/osm_procedures/7189/Preparation_of_OSMS106.html)
+Codes/data for this compound elsewhere: [CHEMBL581088](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL581088), [Pubchem CID 44528665](https://pubchem.ncbi.nlm.nih.gov/compound/44528665#section=Top), TCMDC-135294, MMV025100, [OSM-S-106](https://malaria.ourexperiment.org/osm_procedures/7189/Preparation_of_OSMS106.html), ZINC000045301248
 
 
 **Calculated Compound Parent Properties:**
@@ -88,7 +88,10 @@ Codes/data for this compound elsewhere: [CHEMBL581088](https://www.ebi.ac.uk/che
 
 [**Late Stage Gametocyte Assay**](https://docs.google.com/spreadsheets/d/17sxyVJC0rmQ3ph1CoNmpxYCln2hoBkmDdU4wdBT3XT8/edit?usp=sharing)
  
-  
+
+There is a limited amount of screening data for OSM-S-106 (CHEMBL581088) in ChEMBL, the only significant activity recorded was against Plasmodium falciparum.
+
+![ChEMBL_OSM_s_106](https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/ChEMBL_OSM_s_106.png)
 
 
 
