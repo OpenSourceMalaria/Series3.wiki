@@ -4,7 +4,7 @@ Relevant molecules on this page are these, which have been resynthesised for thi
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/UNC%20and%20KSU%20Nov%202018.png" align="centre" height="160" ></a>
 
-# Possibility 1: _Pfal_ asparagine tRNA ligase ('the synthetase")
+# Possibility 1: _Pfal_ asparagine tRNA ligase ("the synthetase")
 
 [There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits _Pfal_ asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12). This is an interesting, unique target, e.g. [here](https://www.nature.com/articles/ncomms9775). Several experiments were scheduled to validate this finding:
 
