@@ -34,7 +34,7 @@ Carbonic anhydrase (CA) [has also been raised as a potential target worthy of fu
 
 Sally-Ann Poulsen published an important [study](https://doi.org/10.1016/j.ijpddr.2017.01.003) examining 31 primary sulfonamide compounds sourced from the GlaxoSmithKline (GSK) Tres Cantos antimalarial set (TCAMS) for their ability selectively to inhibit the _in vitro_ growth of _Pfal_ asexual stage malaria parasites. The aromatic sulfonamide moiety is known to inhibit CA from many organisms so the compounds were assessed for recombinant _Pfal_ CA (PfCA) mediated inhibition of CO2 hydration. The PfCA inhibition activity did not correlate with antiplasmodial potency. OSM-S-106 was (we think) not included in this paper, though it was in the TCAMS set.
 
-Sally-Ann Poulsen and her student have now obtained a crystal structure of human CA with OSM-S-106 bound. Need link to issue.
+Sally-Ann Poulsen and her student Sarah Mueller have now obtained [a crystal structure of human CA with OSM-S-106 bound](https://github.com/OpenSourceMalaria/Series3/issues/24).
 
 Earlier, Chris Swain had conducted a study on a homology model of Pfη Carbonic Anhydrase in [Issue 21](https://github.com/OpenSourceMalaria/Series3/issues/21) which can be used for further study if necessary - note the crystallography above is of the human enzyme, which is easier to crystallise than the Pf enzyme.
 
