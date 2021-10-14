@@ -16,7 +16,7 @@ Original Labtrove Lab Books for Series 3 [Synthetic Chemistry](http://malaria.ou
 At the very start of the project, the work was discussed on The Synaptic Leap, for example [here](http://www.thesynapticleap.org/node/343).
 
 ## **Reports/Theses**
-[James Cronshaw's Honours Thesis](http://figshare.com/articles/ThesisforUpload.pdf/102049) (has been examined).
+[James Cronshaw's Honours Thesis](http://figshare.com/articles/ThesisforUpload.pdf/102049) (has been examined).  
 [Bryn Parry's UCL MSc thesis](https://github.com/OpenSourceMalaria/Series3/blob/master/Reports%20and%20Theses/Bryn%20Parry%20UCL%202019%20/G.Bryn%20Parry%20MSc%20Updated%20Dissertation.pdf)
 
 ## **Issues/Github discussion**
