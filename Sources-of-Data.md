@@ -17,6 +17,7 @@ At the very start of the project, the work was discussed on The Synaptic Leap, f
 
 ## **Reports/Theses**
 [James Cronshaw's Honours Thesis](http://figshare.com/articles/ThesisforUpload.pdf/102049) (has been examined).
+[Bryn Parry's UCL MSc thesis](https://github.com/OpenSourceMalaria/Series3/blob/master/Reports%20and%20Theses/Bryn%20Parry%20UCL%202019%20/G.Bryn%20Parry%20MSc%20Updated%20Dissertation.pdf)
 
 ## **Issues/Github discussion**
 These can be found by clicking "Issues" on this page, above, or [filtering on "Series 3" in the older general OSM To Do list](https://github.com/OpenSourceMalaria/OSM_To_Do_List/labels/Series%203).
