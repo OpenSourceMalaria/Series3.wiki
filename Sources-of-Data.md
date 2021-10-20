@@ -10,6 +10,7 @@
 [Composite of Synthetic Chemistry Data for Original Hit](https://docs.google.com/document/d/1XBei-FAONxOuAkBOgk-p2wN-8rj3XZmvHUtoM5Syc3I/edit)<br>
 [Composite Document Index of Series 3 Compounds](https://docs.google.com/document/d/1r-jJ0t4YuP3zsFnIPSM2K_cZjsak3JJhqNrfwMGr5Sw/edit)<br>
 [Ryan Macdonald's Lab Notebook](https://au-mynotebook.labarchives.com/share/Ryan%2520Macdonald/MC4wfDI5OTgxLzAvVHJlZU5vZGUvNDQ5NTg1MDA3fDAuMA==)<br>
+[Bryn Parry's Lab Notebook](https://uk-mynotebook.labarchives.com/share/Bryn%2520Parry/MC4wfDExMTA5LzAvVHJlZU5vZGUvNzgzNTQxNzI4fDAuMA==)  
 [Index of existing Series 3 compounds](https://docs.google.com/document/d/1TNHPUa4OaEHVj8xVbqlOUUCSEbydEDcGwanmBX0VKvM/edit?usp=sharing)<br>
 [Table of all OSM S3 compounds](https://docs.google.com/document/d/1r-jJ0t4YuP3zsFnIPSM2K_cZjsak3JJhqNrfwMGr5Sw/edit)<br>
 Original Labtrove Lab Books for Series 3 [Synthetic Chemistry](http://malaria.ourexperiment.org/aminotpseries) and [General Biological Results for OSM, containing many Series 3 results](http://malaria.ourexperiment.org/biological_data).<br>
