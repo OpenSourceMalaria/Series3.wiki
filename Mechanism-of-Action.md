@@ -6,7 +6,7 @@ Relevant molecules on this page are these, which have been resynthesised for thi
 
 # Possibility 1: _Pfal_ asparagine tRNA ligase ("the synthetase")
 
-[There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits _Pfal_ asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12). This is an interesting, unique target, e.g. [here](https://www.nature.com/articles/ncomms9775). Several experiments were scheduled to validate this finding:
+[There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits _Pfal_ asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12). This is an interesting, unique target, e.g. [here](https://www.nature.com/articles/ncomms9775). The tRNA synthetases are [of interest as drug targets](https://www.nature.com/articles/s41573-019-0026-3) generally and specifically [for infectious disease](https://www.sciencedirect.com/science/article/pii/S0006295218302181). Several experiments were scheduled to validate this finding:
 
 a) Marcus Lee (Sanger) is doing Cas9 validation and Jacquin Niles (MIT) is doing conditional knock-downs.
 
