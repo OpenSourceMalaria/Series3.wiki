@@ -3,7 +3,7 @@
 ## Compounds Synthesised and Biologically Evaluated
 (as of early 2019 - raw files are available in this repo for editing)
 
-<img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Sheets%20of%20Compounds%20Made/S3%20Synthesised%20and%20tested%20v3.png" align="centre">
+<img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Sheets%20of%20Compounds%20Made/S3%20Synthesised%20and%20not%20tested%20edited.png" align="centre">
 
 Compound OSM-S-106 is the original hit, and easily the most active. The top row of compounds are the only analogs evaluated to date that possess any activity. All others are inactive. Molecules OSM-S-72 to OSM-S-80 are commercially available molecules. 
 
