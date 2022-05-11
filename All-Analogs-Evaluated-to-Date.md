@@ -18,6 +18,10 @@ Some solubility issues were flagged in previous rounds of testing for the aminot
 
 All the other molecules were intermediates to the final products and they too were not potent.
 
+**May 2022**: a selection of SAR data highlighting a few key features discovered to date.
+
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Sheets%20of%20Compounds%20Made/SAR%20Play%20v1.png" align="centre" height="500" ></a>
+
 Results from the [November/December 2018 S3 screen](https://github.com/OpenSourceMalaria/Series4/issues/65) (**all novel** compounds in this screen were **inactive**):
 
 <img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Series%203%20Nov%202018.jpg" align="centre" >
