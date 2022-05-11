@@ -95,5 +95,5 @@ There is a limited amount of screening data for OSM-S-106 (CHEMBL581088) in ChEM
 
 A May 2022 summary of the data on the original hit:
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Molecule%20Evaluations/Original%20Hit%20Data/OSM-S-106%20Data%20Summary%20May%202022.png" align="centre" height="160" ></a>
+<a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Molecule%20Evaluations/Original%20Hit%20Data/OSM-S-106%20Data%20Summary%20May%202022.png" align="centre" height="500" ></a>
 
