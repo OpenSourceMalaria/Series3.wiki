@@ -6,6 +6,7 @@
 [Sister sheet that explains column headings (i.e. assays used)](https://docs.google.com/spreadsheets/d/1CyF9O1zu46I-l2eRgRtMK8oBZRJV2um0482j17aVIC4/edit#gid=0).<br>
 
 ## **Lab Notebooks**
+[Yinuo Wang's Lab Notebook](https://tinyurl.com/YinuoWang-ELN). Yinuo is a PhD student at UCL.
 [Mathamsanqa (Tha) Bhebhe's Lab Notebook](https://au-mynotebook.labarchives.com/share/Tha%2520OSM%2520Series%25203/MjAuOHwyNzA2OS8xNi9UcmVlTm9kZS8zNTExOTk0NjU0fDUyLjg=)<br>
 [Composite of Synthetic Chemistry Data for Original Hit](https://docs.google.com/document/d/1XBei-FAONxOuAkBOgk-p2wN-8rj3XZmvHUtoM5Syc3I/edit)<br>
 [Composite Document Index of Series 3 Compounds](https://docs.google.com/document/d/1r-jJ0t4YuP3zsFnIPSM2K_cZjsak3JJhqNrfwMGr5Sw/edit)<br>
