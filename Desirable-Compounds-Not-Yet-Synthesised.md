@@ -35,3 +35,6 @@ In the course of [predictive work performed by Vito Spadaveccio](https://github.
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/DCNYS/The%20Inverted.png" height="200" ></a>
 
 Several compounds were suggested as a result of [modeling studies with the potential kinase target PKA](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/549).
+
+The **Benzoimidazole**: InChI=1S/C13H12N4O2S/c14-10-5-2-6-11-12(10)17-13(16-11)8-3-1-4-9(7-8)20(15,18)19/h1-7H,14H2,(H,16,17)(H2,15,18,19) shown at https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/11
+
