@@ -38,3 +38,4 @@ Several compounds were suggested as a result of [modeling studies with the poten
 
 The **Benzoimidazole**: InChI=1S/C13H12N4O2S/c14-10-5-2-6-11-12(10)17-13(16-11)8-3-1-4-9(7-8)20(15,18)19/h1-7H,14H2,(H,16,17)(H2,15,18,19) shown at https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/11
 
+The potency of OSM-S-137 led to calls to make the analog lacking the sulfonamide, see [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/33) and [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/4), which has apparently been evaluated previously as TCMDC-132385.
