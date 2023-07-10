@@ -12,7 +12,7 @@ a) Marcus Lee (Sanger) is doing CRISPR-Cas9 validation ([this supported the synt
 
 b) Stuart Ralph (Uni Melbourne) is happy to investigate by using radiolabelled amino acids +/- OSM-S-106 to see if protein synthesis is affected (as predicted), and to see if the IC50 alters in the presence of excess asparagine. The former experiment is something that Sabine Ottilie in Elizabeth's lab is also happy to do.
 
-c) Ho Leung has built a homology model of the target, and has started docking of ligand and target. He is happy to express the protein in his lab if helpful towards a biophysics or co-crystal structure validation. Protein expression was also been volunteered by the SGC (Al Edwards, offline suggestion to Mat Todd) leading to the biochemical assay mentioned below. Shozeb Haider also developed [a preliminary homology model](https://github.com/OpenSourceMalaria/Series3/issues/20) for this target.
+c) Ho Leung has built [a homology model of the target](https://github.com/OpenSourceMalaria/Series3/issues/12), and has started docking of ligand and target. He is happy to express the protein in his lab if helpful towards a biophysics or co-crystal structure validation. Protein expression was also been volunteered by the SGC (Al Edwards, offline suggestion to Mat Todd) leading to the biochemical assay mentioned below. Shozeb Haider also developed [a preliminary homology model](https://github.com/OpenSourceMalaria/Series3/issues/20) for this target.
 
 d) Valentina Garcia in Joe DeRisi's lab at UCSF have conducted [cell-free translation inhibition experiments that appeared to show OSM-S-106 does not inhibit translation](https://github.com/OpenSourceMalaria/Series3/issues/15), but this is not inconsistent with inhibition of Arg-tRNA ligase.
 
