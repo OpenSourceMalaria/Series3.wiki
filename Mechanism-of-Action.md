@@ -12,13 +12,13 @@ a) Marcus Lee (Sanger) is doing Cas9 validation and Jacquin Niles (MIT) is doing
 
 b) Stuart Ralph (Uni Melbourne) is happy to investigate by using radiolabelled amino acids +/- OSM-S-106 to see if protein synthesis is affected (as predicted), and to see if the IC50 alters in the presence of excess asparagine. The former experiment is something that Sabine Ottilie in Elizabeth's lab is also happy to do.
 
-c) Ho Leung has built a homology model of the target, and has started docking of ligand and target. He is happy to express the protein in his lab if helpful towards a biophysics or co-crystal structure validation. Protein expression has also been volunteered by the SGC (Al Edwards, offline suggestion to Mat Todd).
+c) Ho Leung has built a homology model of the target, and has started docking of ligand and target. He is happy to express the protein in his lab if helpful towards a biophysics or co-crystal structure validation. Protein expression was also been volunteered by the SGC (Al Edwards, offline suggestion to Mat Todd) leading to the biochemical assay mentioned below. Shozeb Haider also developed [a preliminary homology model](https://github.com/OpenSourceMalaria/Series3/issues/20) for this target.
 
 d) Valentina Garcia in Joe DeRisi's lab at UCSF have conducted [cell-free translation inhibition experiments that appeared to show OSM-S-106 does not inhibit translation](https://github.com/OpenSourceMalaria/Series3/issues/15), but this is not inconsistent with inhibition of Arg-tRNA ligase.
 
 e) [Metabolomics experiments on OSM-S-106](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/524) by Darren Creek et al. had been inconclusive, with a "general death" profile observed.
 
-f) [A direct biochemical assay on recombinant protein performed at SGC-Unicamp](https://github.com/OpenSourceMalaria/Series3/issues/16) suggested that NRS is not the target, given that no inhibition was seen, though the assay lacked a positive control (because there wasn't one available). Subsequent work by Leann Tilley's group has elucidated why this biochemical assay gave no inhibition - to be published shortly.
+f) [A direct biochemical assay on recombinant protein performed at SGC-Unicamp](https://github.com/OpenSourceMalaria/Series3/issues/16) by Rafa Counago suggested that NRS is not the target, given that no inhibition was seen, though the assay lacked a positive control (because there wasn't one available). Subsequent work by Leann Tilley's group has elucidated why this biochemical assay gave no inhibition - to be published shortly.
 
 Leann Tilley has also published her group's work on the related target, [Pfal tyrosine tRNA synthetase](https://www.science.org/doi/10.1126/science.abn0611).
 
