@@ -1,6 +1,6 @@
 The mechanism of action (MoA) of this series (exemplified by the hit OSM-S-106) is not known, and this is under active investigation. Though it has been challenging to find analogs in this series that are as biologically active as OSM-S-106, the promise of the series is significantly increased if OSM-S-106 were to possess a novel MoA.
 
-Relevant molecules on this page are these, which have been resynthesised for this project (sometimes repeatedly) e.g. in [Issue 18](https://github.com/OpenSourceMalaria/Series3/issues/18).
+Relevant molecules on this page are these, which have been resynthesised for this project (sometimes repeatedly) e.g. in [Issue 18](https://github.com/OpenSourceMalaria/Series3/issues/18). An early draft of an MoA paper was posted [here](https://docs.google.com/document/d/1knEIKTmouubLBNEnlveFEJZzEPWGTfgUFLGUUm5q12k/edit#) but is now superceded.
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/UNC%20and%20KSU%20Nov%202018.png" align="centre" height="160" ></a>
 
