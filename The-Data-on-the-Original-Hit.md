@@ -31,6 +31,7 @@ Codes/data for this compound elsewhere: [CHEMBL581088](https://www.ebi.ac.uk/che
 |---------|-----------------|--------------------|--------------|------------------------|
 |0.036 uM |0.088 uM         |0.13 uM             |0.036 uM      |102 uM                  |
 
+OSM-S-106 was also [evaluated in June/July 2018 at Dundee](https://github.com/OpenSourceMalaria/Series3/issues/6), giving values of ca. 100 nM.
 
 [**Solubility**](https://docs.google.com/spreadsheets/d/1AwLd0_53pkqYUNo6cdKFm2-yl8luJI20gx6WxGeFvNI/edit?usp=sharing)
 
