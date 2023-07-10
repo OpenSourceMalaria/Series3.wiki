@@ -24,4 +24,5 @@ Reuben McKay's [ELN](https://uk-mynotebook.labarchives.com/share/Reuben%2520McKa
 [Bryn Parry's UCL MSc thesis](https://github.com/OpenSourceMalaria/Series3/blob/master/Reports%20and%20Theses/Bryn%20Parry%20UCL%202019%20/G.Bryn%20Parry%20MSc%20Updated%20Dissertation.pdf)
 
 ## **Issues/Github discussion**
-These can be found by clicking "Issues" on this page, above, or [filtering on "Series 3" in the older general OSM To Do list](https://github.com/OpenSourceMalaria/OSM_To_Do_List/labels/Series%203).
+These can be found by clicking "Issues" on this page, above, or [filtering on "Series 3" in the older general OSM To Do list](https://github.com/OpenSourceMalaria/OSM_To_Do_List/labels/Series%203).  
+The older version of the Series 3 wiki is [here](https://openwetware.org/wiki/OpenSourceMalaria:GSK_Amino-thienopyrimidine_Series) with an offline copy archived [here](https://uk-mynotebook.labarchives.com/share/Lord%2520Matthew%2520of%2520Todd/MjkuOTAwMDAwMDAwMDAwMDAyfDM1MDEvMjMvVHJlZU5vZGUvMTAwOTUxNzM3M3w3NS44OTk5OTk5OTk5OTk5OQ==)  
