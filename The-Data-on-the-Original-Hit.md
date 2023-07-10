@@ -71,6 +71,7 @@ Codes/data for this compound elsewhere: [CHEMBL581088](https://www.ebi.ac.uk/che
 | >375                        |<1                                            |<5                         | <5           |<0.07     |low          |
 
 
+OSM-S-106 was [sent to Pfizer for an in vitro biofunctionalisation experiment](https://github.com/OpenSourceMalaria/Series3/issues/3) (April 2018) - data have not been posted anywhere yet.
 
 [**Liver stage malaria activity**](https://docs.google.com/spreadsheets/d/1qzgP--n5TH4zPC0yZPsF-OZSM48hFJZdXs7IZ3Ecf0A/edit?usp=sharing)
 
