@@ -1,6 +1,6 @@
 [Index of all Series 3 compounds](https://docs.google.com/document/d/1r-jJ0t4YuP3zsFnIPSM2K_cZjsak3JJhqNrfwMGr5Sw/edit) and [Master List of all OSM compounds](https://docs.google.com/spreadsheets/d/1Rvy6OiM291d1GN_cyT6eSw_C3lSuJ1jaR7AJa8hgGsc/edit#gid=510297618) (can filter on Series 3) <-- There is a chance that not all Series 3 compounds are in the Master List.
 
-## Compounds Synthesised and Biologically Evaluated
+## Compounds Synthesised and Biologically Evaluated (oldest on top, newest at the bottom)
 (as of early 2019 - raw files are available in this repo for editing)
 
 <img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Sheets%20of%20Compounds%20Made/S3%20Synthesised%20and%20tested%20v4%20edited.png" align="centre">
@@ -25,3 +25,7 @@ All the other molecules were intermediates to the final products and they too we
 Results from the [November/December 2018 S3 screen](https://github.com/OpenSourceMalaria/Series4/issues/65) (**all novel** compounds in this screen were **inactive**):
 
 <img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/Series%203%20Nov%202018.jpg" align="centre" >
+
+Results from [2023](https://tinyurl.com/YinuoWang-ELN) (all novel compounds were inactive):
+
+<img width="900" alt="conclusion SAR" src="https://github.com/OpenSourceMalaria/Series3/assets/102600515/79446eda-86cd-4605-9096-ad0d95835ed6">
