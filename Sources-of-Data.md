@@ -6,7 +6,7 @@
 [Sister sheet that explains column headings (i.e. assays used)](https://docs.google.com/spreadsheets/d/1CyF9O1zu46I-l2eRgRtMK8oBZRJV2um0482j17aVIC4/edit#gid=0).<br>
 
 ## **Lab Notebooks**
-[Yinuo Wang's Lab Notebook](https://tinyurl.com/YinuoWang-ELN). Yinuo is a PhD student at UCL.  
+[Yinuo Wang's Lab Notebook](https://tinyurl.com/YinuoWang-ELN). Yinuo is a current PhD student at UCL.  
 [Mathamsanqa (Tha) Bhebhe's Lab Notebook](https://au-mynotebook.labarchives.com/share/Tha%2520OSM%2520Series%25203/MjAuOHwyNzA2OS8xNi9UcmVlTm9kZS8zNTExOTk0NjU0fDUyLjg=)<br>
 [Mat Todd's Lab Notebook](https://uk-mynotebook.labarchives.com/share/Lord%2520Matthew%2520of%2520Todd/MjQuN3wzNTAxLzE5L1RyZWVOb2RlLzM1Nzk4NjAwMTZ8NjIuNjk5OTk5OTk5OTk5OTk2) for miscellaneous files.  
 [Composite of Synthetic Chemistry Data for Original Hit](https://docs.google.com/document/d/1XBei-FAONxOuAkBOgk-p2wN-8rj3XZmvHUtoM5Syc3I/edit)<br>
