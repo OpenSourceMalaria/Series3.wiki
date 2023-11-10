@@ -12,7 +12,9 @@ Relevant molecules on this page are these, which have been resynthesised for thi
 
 a) Stanley from the University of Melbourne examined OSM-S-106's ability to inhibit protein translation to investigate _Pf_ AsnRS as a potential target. Inhibiting _Pf_ AsnRS also results in the accumulation of uncharged tRNA and leads to eIF2α phosphorylation, further supporting OSM-S-106's targeting of _Pf_ AsnRS.
 
-b) Stanley found that strong strong signal for Asn-OSM-S-106 adduct in LCMS at m/z 421.0746 if treated OSM-S-106 into _Pf_ cell culture. 
+b) Stanley found that strong strong signal for Asn-OSM-S-106 adduct in LCMS at m/z 421.0746 if treated OSM-S-106 into _Pf_ cell culture.
+
+c) Further characterisation of OSM-S-106’s targets. (1) PfAsnRSR487S mutation line exhibited a 2.3-fold decreased sensitivity to OSM-S-106, consistent with PfAsnRS being an important target. (2) knockdown of PfNT4, PfGDH3 and PfCA(another potential target for 106) did not have a significant impact on parasite growth, consistent with previous studies for PfNT4 and PfGDH3. Differential sensitivity to OSM-S-106 was not observed following knockdown of PfAlaRS, PfGlyRS, PfGDH3, PfCA, arguing against these proteins being important targets of the inhibitor. 
 
 
 **Below are previous studies.** Some results were inconsistent with our findings that OSM-S-106 inhibits Pf AsnRs due to the absence of tRNA involvement.
