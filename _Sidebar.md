@@ -3,6 +3,14 @@
 
 [[Sources of Data]]
 
+## Mechanism of Action, Activity and Toxicity
+[[Mechanism of Action]]
+
+## Synthetic Chemistry
+[[Synthesis of the Original Hit]]
+
+[[Desirable Compounds Not Yet Synthesised]]
+
 ## Structure-Activity Relationships
 [[The Data on the Original Hit]]
 
@@ -11,14 +19,6 @@
 [[Compounds Synthesised But Not Evaluated]]
 
 [[The Surrounding Chemical Space]]
-
-## Mechanism of Action, Activity and Toxicity
-[[Mechanism of Action]]
-
-## Synthetic Chemistry
-[[Synthesis of the Original Hit]]
-
-[[Desirable Compounds Not Yet Synthesised]]
 
 ## Misc
 [[Funding for this Series]]
