@@ -1,21 +1,34 @@
 
 
-The mechanism of action (MoA) of this series (exemplified by the hit OSM-S-106) is under investigation, and the _Pfal_ asparagine tRNA synthetase (_Pf_ AsnRs) has been explored as a potential target. The preprint paper [here](https://www.researchsquare.com/article/rs-3198291/v1) includes all the biological studies that have been carried out to investigate the new target and its MoA. The ongoing work on the series would improve the OSM-S-106 based on the understanding of reaction hijacking. 
+The mechanism of action (MoA) of this series (exemplified by the hit OSM-S-106) is under investigation, and the _Pfal_ asparagine tRNA synthetase (**_Pf_ AsnRs**) has been explored as a potential target. **The preprint paper [here]**(https://www.researchsquare.com/article/rs-3198291/v1) includes all the biological studies that have been carried out to investigate the new target and its MoA. The ongoing work on the series would improve the OSM-S-106 based on the understanding of reaction hijacking. 
 
-Relevant molecules on this page are these, which have been resynthesised for this project (sometimes repeatedly) e.g. in [Issue 18](https://github.com/OpenSourceMalaria/Series3/issues/18). An early draft of an MoA paper was posted [here](https://docs.google.com/document/d/1knEIKTmouubLBNEnlveFEJZzEPWGTfgUFLGUUm5q12k/edit#) but is now superceded by the preprint paper [here](https://www.researchsquare.com/article/rs-3198291/v1)
+Here are the molecules (106 and 106 derivatives) from latest SAR: 
 
-<a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/UNC%20and%20KSU%20Nov%202018.png" align="centre" height="160" ></a>
+<img width="823" alt="Screenshot 2023-11-15 at 14 12 42" src="https://github.com/OpenSourceMalaria/Series3/assets/102600515/257ccf65-5e1c-4449-9a9a-abec94bd57cd">
+
+<img width="820" alt="Screenshot 2023-11-15 at 14 15 34" src="https://github.com/OpenSourceMalaria/Series3/assets/102600515/3d1835d8-4ea6-4955-ab2f-54200a440ac2">
 
 # _Pf_ AsnRs 
 
 **All the results related to biological experiments are provided in the preprint [here](https://www.researchsquare.com/article/rs-3198291/v1).**
 
-a) Stanley from the University of Melbourne examined OSM-S-106's ability to inhibit protein translation to investigate _Pf_ AsnRS as a potential target. Inhibiting _Pf_ AsnRS also results in the accumulation of uncharged tRNA and leads to eIF2α phosphorylation, further supporting OSM-S-106's targeting of _Pf_ AsnRS.
+**About the new target:**
 
-b) Stanley found that strong strong signal for Asn-OSM-S-106 adduct in LCMS at m/z 421.0746 if treated OSM-S-106 into _Pf_ cell culture.
+* Stanley from the University of Melbourne investigated Pf AsnRS as a potential target by examining OSM-S-106's ability to inhibit protein translation. This inhibition led to uncharged tRNA accumulation and eIF2α phosphorylation, supporting the targeting of Pf AsnRS by OSM-S-106.
 
-c) Further characterisation of OSM-S-106’s targets. (1) PfAsnRSR487S mutation line exhibited a 2.3-fold decreased sensitivity to OSM-S-106, consistent with PfAsnRS being an important target. (2) knockdown of PfNT4, PfGDH3 and PfCA(another potential target for 106) did not have a significant impact on parasite growth, consistent with previous studies for PfNT4 and PfGDH3. Differential sensitivity to OSM-S-106 was not observed following knockdown of PfAlaRS, PfGlyRS, PfGDH3, PfCA, arguing against these proteins being important targets of the inhibitor. 
+* In LCMS analyses, a strong signal for the Asn-OSM-S-106 adduct (m/z 421.0746) was detected when OSM-S-106 was treated in Pf cell culture.
 
+* Further characterisation of OSM-S-106’s targets showed: (1) PfAsnRS^R487S mutation line had 2.3-fold lower sensitivity to OSM-S-106, implying PfAsnRS as a key target. (2) Knockdown of PfNT4, PfGDH3, and PfCA (another potential 106 target) did not significantly impact parasite growth, consistent with previous findings. (3) No differential sensitivity to OSM-S-106 was observed following knockdown of PfAlaRS, PfGlyRS, PfGDH3, or PfCA, suggesting these proteins are not major targets.
+
+**106 selectivity of _Pf_ AsnRs but not _Hs_ AsnRs:**
+
+* Recombinant HsAsnRS showed limited capacity to form Asn-OSM-S-106 adducts compared to PfAsnRS (m/z 421.0735), with 18-fold lower intensity.
+
+* OSM-S-106 reduces ATP usage by PfAsnRS but not HsAsnRS. In the presence of tRNA, 106 increases ATP consumption, indicating productive aminoacylation. It effectively inhibits PfAsnRS, PfAsnRS^R487S, and partially HsAsnRS. Susceptibility to reaction hijacking appears to depend more on the ability to generate the Asn-OSM-S-106 adduct than on binding the preformed conjugate.
+
+* The structural difference between PfAsnRS and HsAsnRS lies in a unique Plasmodium-specific insertion near the flipping loop. This loop secures the activated Asn-AMP intermediate and shifts to accommodate the tRNA acceptor stem. In PfAsnRS, a large insert may prolong Asn-tRNA binding, allowing more time for OSM-S-106 reaction. In HsAsnRS, quicker Asn-tRNA release reduces reaction hijacking chances.
+
+***
 
 **Below are previous studies.** Some results were inconsistent with our findings that OSM-S-106 inhibits Pf AsnRs due to the absence of tRNA involvement.
 
@@ -74,3 +87,4 @@ OSM-S-106 also looks rather similar to the natural product cAMP competitive phos
 
  
 ![cmycin](https://github.com/OpenSourceMalaria/Series3/blob/master/Wiki%20Files/cmycin.png)
+
