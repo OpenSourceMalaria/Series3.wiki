@@ -1,5 +1,7 @@
 ## Background
-[[Origins of OSM Series 3]]
+[[OSM Series 3]]
+
+[[Aims and Current Interest in Series 3]]
 
 [[Sources of Data]]
 
