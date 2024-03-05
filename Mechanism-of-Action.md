@@ -1,8 +1,10 @@
+The mechanism of action (MoA) for this series, highlighted by the lead compound OSM-S-106, is currently being studied. The Plasmodium falciparum asparagine tRNA synthetase (PfAsnRs) is a key target under consideration. 
 
+The newest paper ([Reaction hijacking inhibition of Plasmodium falciparum asparagine tRNA synthetase](https://www.nature.com/articles/s41467-024-45224-z#)) presents comprehensive biological studies focused on this novel target and its MoA. The mechanism of action opens a novel approach to targeting a class of enzymes considered viable drug targets in Plasmodium and other pathogens. 
 
-The mechanism of action (MoA) of this series (exemplified by the hit OSM-S-106) is under investigation, and the _Pfal_ asparagine tRNA synthetase (**_Pf_ AsnRs**) has been explored as a potential target. **The preprint paper [here]**(https://www.researchsquare.com/article/rs-3198291/v1) includes all the biological studies that have been carried out to investigate the new target and its MoA. The ongoing work on the series would improve the OSM-S-106 based on the understanding of reaction hijacking. 
+The ongoing work on the series would improve the OSM-S-106 based on the understanding of reaction hijacking. In addition to PfAsnRs, we are also exploring other potential mechanisms, such as PfCA, and will provide updates as new findings emerge.
 
-Here are the molecules (106 and 106 derivatives) from latest SAR: 
+Here are the molecules (106 and 106 derivatives) from the latest SAR: (**Note: New analogues' latest results will be updated on the [Issues](https://github.com/OpenSourceMalaria/Series3/issues) page.**)
 
 <img width="823" alt="Screenshot 2023-11-15 at 14 12 42" src="https://github.com/OpenSourceMalaria/Series3/assets/102600515/257ccf65-5e1c-4449-9a9a-abec94bd57cd">
 
@@ -10,7 +12,7 @@ Here are the molecules (106 and 106 derivatives) from latest SAR:
 
 # _Pf_ AsnRs 
 
-**All the results related to biological experiments are provided in the preprint [here](https://www.researchsquare.com/article/rs-3198291/v1).**
+**All the results related to biological experiments are provided in the paper [here](https://www.nature.com/articles/s41467-024-45224-z#).**
 
 **About the new target:**
 
@@ -30,7 +32,7 @@ Here are the molecules (106 and 106 derivatives) from latest SAR:
 
 ***
 
-**Below are previous studies.** Some results were inconsistent with our findings that OSM-S-106 inhibits Pf AsnRs due to the absence of tRNA involvement.
+**Below are previous studies history** Some results were inconsistent with our findings that OSM-S-106 inhibits Pf AsnRs due to the absence of tRNA involvement.
 
 [There is experimental evidence from resistant mutant generation by the MalDA consortium that OSM-S-106 inhibits _Pfal_ asparagine tRNA ligase](https://github.com/OpenSourceMalaria/Series3/issues/12). This is an interesting, unique target, e.g. [here](https://www.nature.com/articles/ncomms9775). The tRNA synthetases are [of interest as drug targets](https://www.nature.com/articles/s41573-019-0026-3) generally and specifically [for infectious disease](https://www.sciencedirect.com/science/article/pii/S0006295218302181). Several experiments were scheduled to validate this finding:
 
@@ -50,17 +52,7 @@ Leann Tilley has also published her group's work on the related target, [Pfal ty
 
 There is significant interest in these kinds of targets for other pathogens too, e.g. [bacteria](https://pubs.acs.org/doi/10.1021/jm301756m), giving us a strong rationale for cross-screening.
 
-# Another possibility 1: Kinases
-
-Clues to the MoA may be gleaned from the [surrounding chemical space](https://github.com/OpenSourceMalaria/Series3/wiki/The-Surrounding-Chemical-Space), but a possible MoA, based on the general similarity of OSM-S-106 to other known active compounds, is the inhibition of one or more kinases. [Early predictive modeling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503) suggested several targets (CLK1/CLK3, PKA-R, thymidylate kinase, PfPK5) over others (Sir2a, PI3K, PI4K-3B). [Additional modelling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/549) further supported PKA as a promising target. It was concluded that the compounds may have a promiscuous role _vs._ several kinase targets, but the docking studies were consistent with the experimental observations that small structural changes, of the kinds that had been experimentally investigated, would negatively impact binding (explaining the low number of active analogs discovered to date). (A control compound, OSM-S-123, lacking the sulfonamide and which is inactive vs. the parasite, [has been used to investigate other potential kinases](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503#issuecomment-309237321) and can be used as a check for any binding hypotheses). 
-
-[Subsequent production of two relevant proteins](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) (Pf CLK1 and PKA-R) was successful (see also discussion [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/561)). The below molecules (high, medium, low potency _vs._ Pfal) [were sent to the relevant laboratory in Kansas State University](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-436491932) for evaluation against these proteins ([alongside a known, relevant kinase inhibitor, sunitinib](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-427534496)). A known, structurally related compound [caboxamycin](http://www.chemspider.com/Chemical-Structure.27024217.html) was [suggested](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-434079778) for these experiments, and given the expense, the synthesis [has been started](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-490451980).
-
-
-
-[The same molecules were sent to the University of North Carolina for screening against a broader range of kinases](https://github.com/OpenSourceMalaria/Series3/issues/17) ([shipment](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-436491932); experiments courtesy of Carrow Wells in David Drewry's lab; [data](https://au-mynotebook.labarchives.com/share/Tha%2520OSM%2520Series%25203/NTU2LjR8MjcwNjkvNDI4LTIwNjUvVHJlZU5vZGUvMzU3MTU3NzYxMHwxNDEyLjM5OTk5OTk5OTk5OTk=)). The preliminary results suggested several possible targets for OSM-S-106 (2 non-mutant human kinases TYK2 ([1](https://www.ncbi.nlm.nih.gov/pubmed/25762719), [2](https://www.ncbi.nlm.nih.gov/pubmed/26359499)) and MAP3K19; and PfCDPK1), OSM-S-137 (WEE1 but may be a false positive) and OSM-S-126 (relatively narrow spectrum human FLT3 inhibitor). Kd determinations are ongoing. A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out and showed kinases as the likely target. [Chris Swain verified this with other prediction packages](https://www.macinchem.org/reviews/bioactivities/bioactivities.php)
-
-# Another possibility 2: Carbonic Anhydrase
+# Another possibility 1: Carbonic Anhydrase
 
 Carbonic anhydrase (CA) [has also been raised as a potential target worthy of further investigation multiple times](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/561) also [here](https://github.com/OpenSourceMalaria/Series3/issues/12#issuecomment-458222566). Claudiu T. Supuran and his team from Uni of Florence ran an inhibition assay of OSM-S-106 and OSM-S-123 against PfηCA. [OSM-S-106 looks like a promising inhibitor of PfηCA.](https://github.com/OpenSourceMalaria/Series3/issues/14) 
 
@@ -71,6 +63,15 @@ Sally-Ann Poulsen and her student Sarah Mueller have now obtained [a crystal str
 Earlier, Chris Swain had conducted a study on a homology model of Pfη Carbonic Anhydrase in [Issue 21](https://github.com/OpenSourceMalaria/Series3/issues/21) which can be used for further study if necessary - note the crystallography above is of the human enzyme, which is easier to crystallise than the Pf enzyme.
 
 Benzenesulfonamides bearing various substituted (hetero)aryl rings in the para-position were evaluated as human carbonic anhydrase (hCA, EC 4.2.1.1) inhibitors against isoforms hCA I, II, IX, and XII. Most of the prepared sulfonamides showed low inhibition against hCA I isoform, whereas the other cytosolic isoenzyme, hCA II, was strongly affected. (DOI: 10.1021/acs.jmedchem.5b01771) So it matters which CA is under study.
+
+# Another possibility 2: Kinases
+
+Clues to the MoA may be gleaned from the [surrounding chemical space](https://github.com/OpenSourceMalaria/Series3/wiki/The-Surrounding-Chemical-Space), but a possible MoA, based on the general similarity of OSM-S-106 to other known active compounds, is the inhibition of one or more kinases. [Early predictive modeling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503) suggested several targets (CLK1/CLK3, PKA-R, thymidylate kinase, PfPK5) over others (Sir2a, PI3K, PI4K-3B). [Additional modelling](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/549) further supported PKA as a promising target. It was concluded that the compounds may have a promiscuous role _vs._ several kinase targets, but the docking studies were consistent with the experimental observations that small structural changes, of the kinds that had been experimentally investigated, would negatively impact binding (explaining the low number of active analogs discovered to date). (A control compound, OSM-S-123, lacking the sulfonamide and which is inactive vs. the parasite, [has been used to investigate other potential kinases](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/503#issuecomment-309237321) and can be used as a check for any binding hypotheses). 
+
+[Subsequent production of two relevant proteins](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573) (Pf CLK1 and PKA-R) was successful (see also discussion [here](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/561)). The below molecules (high, medium, low potency _vs._ Pfal) [were sent to the relevant laboratory in Kansas State University](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-436491932) for evaluation against these proteins ([alongside a known, relevant kinase inhibitor, sunitinib](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-427534496)). A known, structurally related compound [caboxamycin](http://www.chemspider.com/Chemical-Structure.27024217.html) was [suggested](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-434079778) for these experiments, and given the expense, the synthesis [has been started](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-490451980).
+
+
+[The same molecules were sent to the University of North Carolina for screening against a broader range of kinases](https://github.com/OpenSourceMalaria/Series3/issues/17) ([shipment](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/573#issuecomment-436491932); experiments courtesy of Carrow Wells in David Drewry's lab; [data](https://au-mynotebook.labarchives.com/share/Tha%2520OSM%2520Series%25203/NTU2LjR8MjcwNjkvNDI4LTIwNjUvVHJlZU5vZGUvMzU3MTU3NzYxMHwxNDEyLjM5OTk5OTk5OTk5OTk=)). The preliminary results suggested several possible targets for OSM-S-106 (2 non-mutant human kinases TYK2 ([1](https://www.ncbi.nlm.nih.gov/pubmed/25762719), [2](https://www.ncbi.nlm.nih.gov/pubmed/26359499)) and MAP3K19; and PfCDPK1), OSM-S-137 (WEE1 but may be a false positive) and OSM-S-126 (relatively narrow spectrum human FLT3 inhibitor). Kd determinations are ongoing. A [SwissTarget prediction report](https://cloud.githubusercontent.com/assets/3164942/26369310/4b480842-3fc2-11e7-893d-48e8b03cd818.jpg) was also carried out and showed kinases as the likely target. [Chris Swain verified this with other prediction packages](https://www.macinchem.org/reviews/bioactivities/bioactivities.php)
 
 # Another possibility 3: A combination of mechanisms
 
