@@ -9,7 +9,7 @@
 
 # Ongoing now:
 
-Edited by Yinuo, currently PhD student working on OSM-S3
+**Edited by Yinuo, currently PhD student working on OSM-S3**
 
 ## 1. New analogues of OSM-S-106 with single atom replacements:
 
