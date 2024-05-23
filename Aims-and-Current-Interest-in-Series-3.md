@@ -7,9 +7,11 @@
 
 3. To source more chemical and biological inputs from the widest possible community (cross-screening).
 
-### Ongoing now (Edited by Yinuo, currently PhD student working on OSM-S3):
+# Ongoing now:
 
-**1. New analogues of OSM-S-106 with single atom replacements: **
+Edited by Yinuo, currently PhD student working on OSM-S3
+
+## 1. New analogues of OSM-S-106 with single atom replacements:
 
 Based on the current SAR understanding, any small change in geometry will cause a loss in IC50 potency. For more information [2024 OSMS3 paper](https://www.nature.com/articles/s41467-024-45224-z) and [All Analogs Evaluated to Date](https://github.com/OpenSourceMalaria/Series3/wiki/All-Analogs-Evaluated-to-Date).
 
@@ -22,8 +24,8 @@ Making single atom replacements (such as adding pyridine or replacing H with F) 
 ![image](https://github.com/OpenSourceMalaria/Series3/assets/102600515/1bc1ca0a-f192-4266-8b14-5f2fd573933c)
 
 
- 
- 
+The current issues with these analogues are mentioned in this [issue](https://github.com/OpenSourceMalaria/Series3/issues/36). The challenge of achieving super low yields in direct borylation on the thienopyrimidine core 4 has received a lot of support from passionate organic chemists on online platforms. See the [LinkedIn Post ](https://www.linkedin.com/feed/update/urn:li:activity:7171502493837815810/). Exploring these ideas and reaction parameters will be carried out using the automated chemistry platform (CAR) at XChem, Diamond Light Source.
+
 
 
 
