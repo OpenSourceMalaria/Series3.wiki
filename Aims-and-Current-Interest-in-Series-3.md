@@ -27,7 +27,7 @@ Making single atom replacements (such as adding pyridine or replacing H with F) 
 The current issues with these analogues are mentioned in this [issue](https://github.com/OpenSourceMalaria/Series3/issues/36). The challenge of achieving super low yields in direct borylation on the thienopyrimidine core 4 has received a lot of support from passionate organic chemists on online platforms. See the [LinkedIn Post ](https://www.linkedin.com/feed/update/urn:li:activity:7171502493837815810/). Exploring these ideas and reaction parameters will be carried out using the automated chemistry platform (CAR) at XChem, Diamond Light Source.
 
 
-OSM-S-106-amino acid (aa) adducts:
+## OSM-S-106-amino acid (aa) adducts:
 
 We naturally wondered about the activity of the other 106-aa derivatives of the molecule because we expect all the 106-aa adducts to show activity. The 106-aa adduct will not easily cross membranes, but the schizont stage is quite permeable, so we expect activity in a 72-hour assay. For example, the synthetic 106-Asn adduct was tested against 3D7 and showed an IC value of 120 nM.
 
