@@ -32,9 +32,9 @@ The current issues with these analogues are mentioned in this [issue](https://gi
 We naturally wondered about the activity of the other 106-aa derivatives of the molecule because we expect all the 106-aa adducts to show activity. The 106-aa adduct will not easily cross membranes, but the schizont stage is quite permeable, so we expect activity in a 72-hour assay. For example, the synthetic 106-Asn adduct was tested against 3D7 and showed an IC value of 120 nM.
 
 
+OSM-LO-91 (OSM-S-106-Proline adduct, YNW69) showed great inhibition against Pf3D7 and no cytotoxicity against HepG2. The idea to start with Proline came from Leann's group; AMS could generate an AMS-Pro adduct LCMS peak in E. coli. AMS is an adenosine sulfamate that inhibits Pf aa-tRNA synthetase.
 
-
-
+<img width="250" alt="Screenshot 2024-05-23 at 13 51 54" src="https://github.com/OpenSourceMalaria/Series3/assets/102600515/e3a124fb-1c92-4b37-96ca-b29045576c25">
 
 
 
