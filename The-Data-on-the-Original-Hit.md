@@ -10,6 +10,26 @@ InChl key: MQMXDJVOZKMSNT-UHFFFAOYSA-N
 
 Codes/data for this compound elsewhere: [CHEMBL581088](https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL581088), [Pubchem CID 44528665](https://pubchem.ncbi.nlm.nih.gov/compound/44528665#section=Top), TCMDC-135294, MMV025100, [OSM-S-106](https://malaria.ourexperiment.org/osm_procedures/7189/Preparation_of_OSMS106.html), ZINC000045301248
 
+## Aug 2025 summary of the data on the original hit:
+
+Simple version: 
+
+<img width="701" height="255" alt="Screenshot 2025-08-11 at 17 22 48" src="https://github.com/user-attachments/assets/0604657e-c5d9-411e-9eb6-e62a91023b8b" />
+
+With in vivo version:
+
+<img width="680" height="302" alt="Screenshot 2025-08-11 at 17 24 01" src="https://github.com/user-attachments/assets/5888ac08-4a3e-4fad-b502-251a07b80e46" />
+
+[OSM-S-106 2025 summary.zip](https://github.com/user-attachments/files/21719377/OSM-S-106.2025.summary.zip)
+
+
+OSM-S-106 — all test results in one: [OSM-S-106_data allinone.xlsx](https://github.com/user-attachments/files/21719388/OSM-S-106_data.allinone.xlsx)
+
+
+
+***
+
+
 
 **Calculated Compound Parent Properties:**
 
