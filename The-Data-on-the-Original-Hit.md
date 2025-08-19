@@ -119,3 +119,17 @@ A May 2022 summary of the data on the original hit:
 
 <a href="url"><img src="https://github.com/OpenSourceMalaria/Series3/blob/master/Molecule%20Evaluations/Original%20Hit%20Data/OSM-S-106%20Data%20Summary%20May%202022.png" align="centre" height="500" ></a>
 
+2024 Summary of Dundee DMPK Data for OSM Compounds
+
+### 🧪 DMPK Summary from Dundee for OSM Compounds
+
+| DDDID        | Batch | DNDi ID     | Purity (%) | Solubility (µM) | CHI logD | HepG2 pIC₅₀ | Microsomal Clearance (mL/min/mg) | T½ (min) |
+|--------------|--------|-------------|-------------|------------------|-----------|---------------|-------------------------------|-----------|
+| DDD00115078  | 3      | OSM-S-106   | 99          | 19.6             | —         | 4.21          | 0.079075                      | 17.53     |
+| DDD02590662  | 1      | OSM-LO-80   | 99          | NR               | —         | 4.67          | 0.099054                      | 13.99     |
+| DDD02590664  | 1      | OSM-LO-87   | 99          | 16.9             | —         | <4            | 0.152101                      | 9.11      |
+
+*NR = Not Reported; “<4” in pIC₅₀ = low cytotoxicity*
+[DNDi Dundee DMPK Data OSM[82].xlsx](https://github.com/user-attachments/files/21853556/DNDi.Dundee.DMPK.Data.OSM.82.xlsx)
+[DNDi_Gisele.Project_Nov2023[50].pptx](https://github.com/user-attachments/files/21853557/DNDi_Gisele.Project_Nov2023.50.pptx)
+
