@@ -16,11 +16,8 @@ Here are the molecules (106 and 106 derivatives) from the latest SAR: (**Note: N
 
 Hijacking mechanism:
 
-<img width="862" height="495" alt="Screenshot 2025-11-26 at 16 31 42" src="https://github.com/user-attachments/assets/4d2a622f-783f-4b2d-b4f6-ef4294ad97c1" />
 
-<img width="862" height="490" alt="Screenshot 2025-11-26 at 16 31 54" src="https://github.com/user-attachments/assets/59f7143f-ff33-4e8c-bb38-03fcac52f80a" />
-
-[hijacking mechanism.pptx](https://github.com/user-attachments/files/23775984/hijacking.mechanism.pptx)
+[Hijacking Mechanism diagrams.pptx](https://github.com/user-attachments/files/23851620/Hijacking.Mechanism.diagrams.pptx)
 
 
 **About the new target:**
